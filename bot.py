@@ -25,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent
 CATALOG_PATH = BASE_DIR / "content_catalog.json"
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CONTACT_BUTTON_TEXT = "التوصية و الاستفسار"
-HIDE_SUMMARIES = True
+HIDE_SUMMARIES = False
 # Set this to True if you want to force users to join the channel first.
 REQUIRE_CHANNEL = True
 
@@ -468,6 +468,7 @@ async def text_router(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
                             write_timeout=300,
                             connect_timeout=30,
                             pool_timeout=30,
+                            protect_content=True,
                         )
 
                 except TimedOut:
@@ -533,11 +534,23 @@ def main() -> None:
         .build()
     )
 
-    application.add_handler(CommandHandler("start", start))
-    application.add_handler(CommandHandler("help", help_command))
-    application.add_handler(CommandHandler("reload", reload_catalog))
-    application.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, text_router))
+    private_chat = filters.ChatType.PRIVATE
 
+    application.add_handler(
+        CommandHandler("start", start, filters=private_chat)
+    )
+    application.add_handler(
+        CommandHandler("help", help_command, filters=private_chat)
+    )
+    application.add_handler(
+        CommandHandler("reload", reload_catalog, filters=private_chat)
+    )
+    application.add_handler(
+        MessageHandler(
+            private_chat & filters.TEXT & ~filters.COMMAND,
+            text_router,
+        )
+    )
     application.add_error_handler(error_handler)
 
     logger.info("Bot is starting...")
