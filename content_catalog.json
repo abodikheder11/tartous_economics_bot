@@ -34,7 +34,18 @@
                   {
                     "id": "curriculum",
                     "label": "مقررات المادة",
-                    "items": []
+                    "items": [
+                      {
+                        "title": "التحليل_الاقتصادي_الجزئي_الجزء_الأول_Royal_Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/microeconomic_analysis/curriculum/microeconomic_analysis_1.pdf"
+                      },
+                      {
+                        "title": "التحليل_الاقتصادي_الجزئي_الجزء_الثاني_Royal_Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/microeconomic_analysis/curriculum/microeconomic_analysis_2.pdf"
+                      }
+                    ]
                   },
                   {
                     "id": "summaries",
@@ -111,6 +122,11 @@
                         "title": "اللغة العربية - أول 3 محاضرات - Royal Library",
                         "description": "4000",
                         "file": "content/lectures/year1/semester2/arabic/curriculum/arabic_first_3_lectures.pdf"
+                      },
+                      {
+                        "title": "اللغة العربية - 4-8 - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/arabic/curriculum/arabic_first_4_8_lectures.pdf"
                       }
                     ]
                   },
@@ -139,7 +155,23 @@
                   {
                     "id": "curriculum",
                     "label": "مقررات المادة",
-                    "items": []
+                    "items": [
+                      {
+                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles1_4.pdf"
+                      },
+                      {
+                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles5_9.pdf"
+                      },
+                      {
+                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles10_13.pdf"
+                      }
+                    ]
                   },
                   {
                     "id": "summaries",
@@ -174,9 +206,19 @@
                     "label": "مقررات المادة",
                     "items": [
                       {
-                        "title": "مبادئ محاسبة 2 - Royal Library",
+                        "title": "مبادئ محاسبة الاولى والثانية - Royal Library",
                         "description": "4000",
-                        "file": "content/lectures/year1/semester2/accounting_principles_2/curriculum/accounting_principles_2.pdf"
+                        "file": "content/lectures/year1/semester2/accounting_principles_2/curriculum/accounting_principles1_2.pdf"
+                      },
+                      {
+                        "title": "مبادئ محاسبة الثالثة و الرابعة - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/accounting_principles_2/curriculum/accounting_principles3_4.pdf"
+                      },
+                      {
+                        "title": "مبادئ محاسبة الخامسة و السادسة - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester2/accounting_principles_2/curriculum/accounting_principles5_6.pdf"
                       }
                     ]
                   },
@@ -267,6 +309,11 @@
                         "title": "نظم تشغيل الحاسوب - أول محاضرتين - Royal Library",
                         "description": "2000",
                         "file": "content/lectures/year2/semester2/computer_operating_systems/curriculum/computer_operating_systems_first_2_lectures.pdf"
+                      },
+                      {
+                        "title": "نظم تشغيل الحاسوب - 3-4-5-6 - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year2/semester2/computer_operating_systems/curriculum/computer_operating_systems_first_3_6_lectures.pdf"
                       }
                     ]
                   },
@@ -428,6 +475,11 @@
                         "title": "المدخل إلى القانون التجاري - الجزء الثاني - Royal Library",
                         "description": "",
                         "file": "content/lectures/year2/semester2/commercial_law/curriculum/commercial_law_part_2.pdf"
+                      },
+                      {
+                        "title": "المدخل إلى القانون التجاري - الجزء الثالث - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year2/semester2/commercial_law/curriculum/commercial_law_part_3.pdf"
                       }
                     ]
                   },
@@ -609,6 +661,11 @@
                             "title": "المحاسبة الضريبية - الفصل الرابع - Royal Library",
                             "description": "4500",
                             "file": "content/lectures/year3/accounting/semester2/tax_accounting/curriculum/tax_accounting_chapter_4.pdf"
+                          },
+                          {
+                            "title": "المحاسبة الضريبية - الفصل الخامس - Royal Library",
+                            "description": "4500",
+                            "file": "content/lectures/year3/accounting/semester2/tax_accounting/curriculum/tax_accounting_chapter_5.pdf"
                           }
                         ]
                       },
@@ -648,6 +705,11 @@
                             "title": "تقويم المشروعات ودراسات الجدوى - Royal Library",
                             "description": "20000",
                             "file": "content/lectures/year3/accounting/semester2/project_evaluation_feasibility_studies/curriculum/project_evaluation_feasibility_studies.pdf"
+                          },
+                          {
+                            "title": "تقويم_المشروعات_تالتة_محاسبة_تحديد_الأسئلة_الهامة_+_العملي1_1.pdf- Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/project_evaluation_feasibility_studies/curriculum/project_evaluation_feasibility_studies_quests.pdf"
                           }
                         ]
                       },
@@ -684,9 +746,19 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "محاسبة التكاليف الزراعية - Royal Library",
+                            "title": "محاسبة التكاليف الزراعية 1-4- Royal Library",
                             "description": "15000",
                             "file": "content/lectures/year3/accounting/semester2/agricultural_cost_accounting/curriculum/agricultural_cost_accounting.pdf"
+                          },
+                          {
+                            "title": "محاسبة التكاليف الزراعية 5- Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/agricultural_cost_accounting/curriculum/agricultural_cost_accounting_2.pdf"
+                          },
+                          {
+                            "title": "محاسبة التكاليف الزراعية 6- Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/agricultural_cost_accounting/curriculum/agricultural_cost_accounting_3.pdf"
                           }
                         ]
                       },
@@ -731,6 +803,26 @@
                             "title": "نظم المعلومات المحاسبية - المحاضرة الثانية والثالثة - Royal Library",
                             "description": "2000",
                             "file": "content/lectures/year3/accounting/semester2/accounting_information_systems/curriculum/accounting_information_systems_lecture_2.pdf"
+                          },
+                          {
+                            "title": "نظم المعلومات المحاسبية - المحاضرة الرابعة - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/accounting_information_systems/curriculum/accounting_information_systems_lecture_4.pdf"
+                          },
+                          {
+                            "title": "نظم المعلومات المحاسبية - المحاضرة الخامسة - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/accounting_information_systems/curriculum/accounting_information_systems_lecture_5.pdf"
+                          },
+                          {
+                            "title": "نظم المعلومات المحاسبية - المحاضرة السادسة - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/accounting_information_systems/curriculum/accounting_information_systems_lecture_6.pdf"
+                          },
+                          {
+                            "title": "نظم المعلومات المحاسبية - المحاضرة العملي - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester2/accounting_information_systems/curriculum/accounting_information_systems_lecture_practical.pdf"
                           }
                         ]
                       },
@@ -815,6 +907,11 @@
                             "title": "التشريعات المالية والمصرفية - Royal Library",
                             "description": "9500",
                             "file": "content/lectures/year3/banking/semester2/financial_banking_legislation/curriculum/financial_banking_legislation.pdf"
+                          },
+                          {
+                            "title": "التشريعات_المالية_والمصرفية_المحاضرات_7،_8،_9،_10،_11_Royal_Library",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester2/financial_banking_legislation/curriculum/financial_banking_legislation_2.pdf"
                           }
                         ]
                       },
@@ -854,6 +951,16 @@
                             "title": "التمويل الدولي - الجزء الأول - Royal Library",
                             "description": "6000",
                             "file": "content/lectures/year3/banking/semester2/international_finance/curriculum/international_finance_part_1.pdf"
+                          },
+                          {
+                            "title": "التمويل الدولي - الجزء الثاني القسم الأول - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester2/international_finance/curriculum/international_finance_part_2_1.pdf"
+                          },
+                          {
+                            "title": "التمويل الدولي - الجزء الثاني القسم الثاني - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester2/international_finance/curriculum/international_finance_part_2_2.pdf"
                           }
                         ]
                       },
@@ -908,6 +1015,11 @@
                             "title": "المحاسبة الضريبية - الفصل الرابع - Royal Library",
                             "description": "4500",
                             "file": "content/lectures/year3/banking/semester2/tax_accounting/curriculum/tax_accounting_chapter_4.pdf"
+                          },
+                          {
+                            "title": "المحاسبة الضريبية - الفصل الخامس - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester2/tax_accounting/curriculum/tax_accounting_chapter_5.pdf"
                           }
                         ]
                       },
@@ -944,8 +1056,8 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "مبادئ التأمين والضمان - Royal Library",
-                            "description": "12000",
+                            "title": "دورات - مبادئ التأمين والضمان - Royal Library",
+                            "description": "",
                             "file": "content/lectures/year3/banking/semester2/insurance_guarantee_principles/curriculum/insurance_guarantee_principles.pdf"
                           }
                         ]
@@ -1187,11 +1299,6 @@
                             "title": "نظرية القرارات - Royal Library",
                             "description": "30000",
                             "file": "content/lectures/year3/management/semester2/decision_theory/curriculum/decision_theory.pdf"
-                          },
-                          {
-                            "title": "نظرية القرارات - مسائل عملي - Royal Library",
-                            "description": "1500",
-                            "file": "content/lectures/year3/management/semester2/decision_theory/curriculum/decision_theory_practical_problems.pdf"
                           }
                         ]
                       },
@@ -1352,6 +1459,11 @@
                             "title": "المحاسبة الإدارية - المحاضرة الثالثة - Royal Library",
                             "description": "3500",
                             "file": "content/lectures/year4/accounting/semester2/management_accounting/curriculum/management_accounting_lecture_3.pdf"
+                          },
+                          {
+                            "title": "المحاسبة الإدارية - المحاضرة الرابعة و الخامسة - Royal Library",
+                            "description": "3500",
+                            "file": "content/lectures/year4/accounting/semester2/management_accounting/curriculum/management_accounting_lecture_4.pdf"
                           }
                         ]
                       },
@@ -1440,7 +1552,18 @@
                       {
                         "id": "curriculum",
                         "label": "مقررات المادة",
-                        "items": []
+                        "items": [
+                          {
+                            "title": "أصول_المراجعة_2_الفصول_7،_8،_9،_10_Royal_Library",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester2/accounting_asol/curriculum/accounting_asol1.pdf"
+                          },
+                          {
+                            "title": "أصول_المراجعة_2_الفصول_11،_12،_13_Royal_Library",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester2/accounting_asol/curriculum/accounting_asol2.pdf"
+                          }
+                        ]
                       },
                       {
                         "id": "summaries",
@@ -1479,7 +1602,18 @@
                       {
                         "id": "curriculum",
                         "label": "مقررات المادة",
-                        "items": []
+                        "items": [
+                          {
+                            "title": "دورات - إدارة المصارف 1 و 2 و 3- Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester2/bank_management/curriculum/bank_management_123.pdf"
+                          },
+                          {
+                            "title": "دورات - إدارة المصارف 4 و 5- Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester2/bank_management/curriculum/bank_management_45.pdf"
+                          }
+                        ]
                       },
                       {
                         "id": "summaries",
@@ -1511,6 +1645,11 @@
                             "title": "إدارة الاستثمار - Royal Library",
                             "description": "10000",
                             "file": "content/lectures/year4/banking/semester2/investment_management/curriculum/investment_management.pdf"
+                          },
+                          {
+                            "title": "إدارة_الاستثمار_القسم_الثاني_Royal_Library",
+                            "description": "10000",
+                            "file": "content/lectures/year4/banking/semester2/investment_management/curriculum/investment_management2.pdf"
                           }
                         ]
                       },
@@ -1732,6 +1871,11 @@
                             "title": "الرقابة الإدارية والمالية - Royal Library",
                             "description": "3500",
                             "file": "content/lectures/year4/management/semester2/administrative_financial_control/curriculum/administrative_financial_control.pdf"
+                          },
+                          {
+                            "title": " الرقابة الإدارية والمالية عملي- Royal Library",
+                            "description": "3500",
+                            "file": "content/lectures/year4/management/semester2/administrative_financial_control/curriculum/administrative_financial_control_2.pdf"
                           }
                         ]
                       },
@@ -1760,7 +1904,13 @@
                       {
                         "id": "curriculum",
                         "label": "مقررات المادة",
-                        "items": []
+                        "items": [
+                          {
+                            "title": "دورات - التسويق الدولي - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester2/international_marketing/curriculum/international_marketing.pdf"
+                          }
+                        ]
                       },
                       {
                         "id": "summaries",
@@ -1787,7 +1937,13 @@
                       {
                         "id": "curriculum",
                         "label": "مقررات المادة",
-                        "items": []
+                        "items": [
+                          {
+                            "title": "دورات - إدارة المنظمات التجارية - Royal Library",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester2/business_organizations_management/curriculum/business_organizations_management.pdf"
+                          }
+                        ]
                       },
                       {
                         "id": "summaries",
