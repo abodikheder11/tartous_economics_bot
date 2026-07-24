@@ -157,17 +157,17 @@
                     "label": "مقررات المادة",
                     "items": [
                       {
-                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "title": "1 مبادئ الإحصاء - Royal Library",
                         "description": "",
                         "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles1_4.pdf"
                       },
                       {
-                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "title": "مبادئ الإحصاء 2- Royal Library",
                         "description": "",
                         "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles5_9.pdf"
                       },
                       {
-                        "title": "دورات - مبادئ الإحصاء - Royal Library",
+                        "title": "3 مبادئ الإحصاء - Royal Library",
                         "description": "",
                         "file": "content/lectures/year1/semester2/statistics_principles/curriculum/statistics_principles10_13.pdf"
                       }
@@ -1056,7 +1056,7 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "دورات - مبادئ التأمين والضمان - Royal Library",
+                            "title": "مبادئ التأمين والضمان - Royal Library",
                             "description": "",
                             "file": "content/lectures/year3/banking/semester2/insurance_guarantee_principles/curriculum/insurance_guarantee_principles.pdf"
                           }
@@ -1604,12 +1604,12 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "دورات - إدارة المصارف 1 و 2 و 3- Royal Library",
+                            "title": " إدارة المصارف 1 و 2 و 3- Royal Library",
                             "description": "",
                             "file": "content/lectures/year4/banking/semester2/bank_management/curriculum/bank_management_123.pdf"
                           },
                           {
-                            "title": "دورات - إدارة المصارف 4 و 5- Royal Library",
+                            "title": " إدارة المصارف 4 و 5- Royal Library",
                             "description": "",
                             "file": "content/lectures/year4/banking/semester2/bank_management/curriculum/bank_management_45.pdf"
                           }
@@ -1906,7 +1906,7 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "دورات - التسويق الدولي - Royal Library",
+                            "title": " التسويق الدولي - Royal Library",
                             "description": "",
                             "file": "content/lectures/year4/management/semester2/international_marketing/curriculum/international_marketing.pdf"
                           }
@@ -1939,7 +1939,7 @@
                         "label": "مقررات المادة",
                         "items": [
                           {
-                            "title": "دورات - إدارة المنظمات التجارية - Royal Library",
+                            "title": "إدارة المنظمات التجارية - Royal Library",
                             "description": "",
                             "file": "content/lectures/year4/management/semester2/business_organizations_management/curriculum/business_organizations_management.pdf"
                           }

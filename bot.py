@@ -25,8 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent
 CATALOG_PATH = BASE_DIR / "content_catalog.json"
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CONTACT_BUTTON_TEXT = "التوصية و الاستفسار"
-HIDE_SUMMARIES = False
-# Set this to True if you want to force users to join the channel first.
+HIDE_SUMMARIES = True
 REQUIRE_CHANNEL = True
 
 REQUIRED_CHANNEL = "@royallibrary26"
