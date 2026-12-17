@@ -13,6 +13,39 @@
         "label": "السنة الأولى",
         "children": [
           {
+            "id": "semester1",
+            "label": "الفصل الأول",
+            "children": [
+              {
+                "id": "math5",
+                "label": "رياضيات 5",
+                "children": [
+                  {
+                    "id": "courses",
+                    "label": "دورات المادة",
+                    "items": []
+                  },
+                  {
+                    "id": "curriculum",
+                    "label": "مقررات المادة",
+                    "items": [
+                      {
+                        "title": "رياضيات 5 - Royal Library",
+                        "description": "",
+                        "file": "content/lectures/year1/semester1/math5/curriculum/Math_Mammoth_Grade5_Samples.pdf"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "summaries",
+                    "label": "ملخصات",
+                    "items": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "id": "semester2",
             "label": "الفصل الثاني",
             "children": [
@@ -243,6 +276,64 @@
         "id": "year2",
         "label": "السنة الثانية",
         "children": [
+          {
+            "id": "semester1",
+            "label": "الفصل الأول",
+            "children": [
+              {
+                "id": "economics",
+                "label": "اقتصاد",
+                "children": [
+                  {
+                    "id": "courses",
+                    "label": "دورات المادة",
+                    "items": []
+                  },
+                  {
+                    "id": "curriculum",
+                    "label": "مقررات المادة",
+                    "items": [
+                      {
+                        "title": "مبادئ التسويق اقتصاد",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/marketing_principles.pdf"
+                      },
+                      {
+                        "title": "نقود ومصارف",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/money_and_banks.pdf"
+                      },
+                      {
+                        "title": "محاسبة شركات الأشخاص اقتصاد",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/partnerships_accounting.pdf"
+                      },
+                      {
+                        "title": "الرياضيات الاقتصادية المحاضرة الأولى اقتصاد",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/economic_mathematics_lecture_1.pdf"
+                      },
+                      {
+                        "title": "الرياضيات الاقتصادية المحاضرة الثانية اقتصاد",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/economic_mathematics_lecture_2.pdf"
+                      },
+                      {
+                        "title": "اقتصاديات المالية العامة اقتصاد",
+                        "description": "",
+                        "file": "content/lectures/year2/semester1/economics/curriculum/public_finance_economics.pdf"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "summaries",
+                    "label": "ملخصات",
+                    "items": []
+                  }
+                ]
+              }
+            ]
+          },
           {
             "id": "semester2",
             "label": "الفصل الثاني",
@@ -541,6 +632,104 @@
             "id": "accounting",
             "label": "محاسبة",
             "children": [
+              {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "accounting_semester1_course",
+                    "label": "محاسبة",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "محاسبة المنشآت المالية 1",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/financial_institutions_accounting_1.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت المالية 2",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/financial_institutions_accounting_2.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت المالية 3",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/financial_institutions_accounting_3.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت المالية 4",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/financial_institutions_accounting_4.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت المالية 5",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/financial_institutions_accounting_5.pdf"
+                          },
+                          {
+                            "title": "محاسبة التكاليف",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/cost_accounting.pdf"
+                          },
+                          {
+                            "title": "محاسبة حكومية",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/governmental_accounting.pdf"
+                          },
+                          {
+                            "title": "الحسابات الاقتصادية القومية جزء 1",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/national_economic_accounts_part_1.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل اول",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_1.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل ثاني",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_2.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل ثالث",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_3.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل رابع",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_4.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل خامس",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_5.pdf"
+                          },
+                          {
+                            "title": "المحاسبة المتوسطة فصل سادس",
+                            "description": "",
+                            "file": "content/lectures/year3/accounting/semester1/accounting_semester1_course/curriculum/intermediate_accounting_chapter_6.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "id": "semester2",
                 "label": "الفصل الثاني",
@@ -848,6 +1037,64 @@
             "label": "مصارف",
             "children": [
               {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "banking_semester1_course",
+                    "label": "مصارف",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "محاسبة التكاليف مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/cost_accounting_banking.pdf"
+                          },
+                          {
+                            "title": "التسويق المصرفي فصل أول مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/banking_marketing_chapter_1.pdf"
+                          },
+                          {
+                            "title": "التسويق المصرفي فصل ثاني مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/banking_marketing_chapter_2.pdf"
+                          },
+                          {
+                            "title": "التسويق المصرفي فصل ثالث مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/banking_marketing_chapter_3.pdf"
+                          },
+                          {
+                            "title": "الإدارة المالية مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/financial_management_banking.pdf"
+                          },
+                          {
+                            "title": "الإدارة المالية المحاضرة الثالثة والرابعة مصارف",
+                            "description": "",
+                            "file": "content/lectures/year3/banking/semester1/banking_semester1_course/curriculum/financial_management_lectures_3_4.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": "semester2",
                 "label": "الفصل الثاني",
                 "children": [
@@ -1123,6 +1370,74 @@
             "label": "إدارة أعمال",
             "children": [
               {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "management_semester1_course",
+                    "label": "ادارة",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "ادارة التسويق",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/marketing_management.pdf"
+                          },
+                          {
+                            "title": "السلوك التنظيمي",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/organizational_behavior.pdf"
+                          },
+                          {
+                            "title": "الادارة المالية المحاضرة 1",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/financial_management_lecture_1.pdf"
+                          },
+                          {
+                            "title": "الادارة المالية المحاضرة2",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/financial_management_lecture_2.pdf"
+                          },
+                          {
+                            "title": "الادارة المالية المحاضرة3",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/financial_management_lecture_3.pdf"
+                          },
+                          {
+                            "title": "الادارة المالية المحاضرة4",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/financial_management_lecture_4.pdf"
+                          },
+                          {
+                            "title": "بحوث العلمليات",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/operations_research.pdf"
+                          },
+                          {
+                            "title": "الادارة المالية (نوطة)",
+                            "description": "",
+                            "file": "content/lectures/year3/management/semester1/management_semester1_course/curriculum/financial_management_notes.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": "semester2",
                 "label": "الفصل الثاني",
                 "children": [
@@ -1357,6 +1672,74 @@
             "label": "محاسبة",
             "children": [
               {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "accounting_semester1_course",
+                    "label": "محاسبة",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "محاسبة الاقسام والفروع",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/departments_and_branches_accounting.pdf"
+                          },
+                          {
+                            "title": "محاسبة التكاليف المعيارية",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/standard_cost_accounting.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت الاستخراجية محاضرة 1",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/extractive_establishments_accounting_lecture_1.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت الاستخراجية محاضرة 2",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/extractive_establishments_accounting_lecture_2.pdf"
+                          },
+                          {
+                            "title": "محاسبة المنشآت الاستخراجية محاضرة 3",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/extractive_establishments_accounting_lecture_3.pdf"
+                          },
+                          {
+                            "title": "محاسبة متقدمة محاضرة 1",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/advanced_accounting_lecture_1.pdf"
+                          },
+                          {
+                            "title": "اصول مراجعة 1 - الفصل الاول",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/auditing_principles_1_chapter_1.pdf"
+                          },
+                          {
+                            "title": "محاسبة تكاليف معيارية",
+                            "description": "",
+                            "file": "content/lectures/year4/accounting/semester1/accounting_semester1_course/curriculum/standard_costs.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": "semester2",
                 "label": "الفصل الثاني",
                 "children": [
@@ -1580,6 +1963,54 @@
             "id": "banking",
             "label": "مصارف",
             "children": [
+              {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "banking_semester1_course",
+                    "label": "مصارف",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "الاسواق المالية محاضرة 1",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester1/banking_semester1_course/curriculum/financial_markets_lecture_1.pdf"
+                          },
+                          {
+                            "title": "اسواق مالية محاضرة 1 و2",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester1/banking_semester1_course/curriculum/financial_markets_lectures_1_2.pdf"
+                          },
+                          {
+                            "title": "ادارة الموازنات العامة",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester1/banking_semester1_course/curriculum/public_budgets_management.pdf"
+                          },
+                          {
+                            "title": "ادارة المصارف الاسلامية",
+                            "description": "",
+                            "file": "content/lectures/year4/banking/semester1/banking_semester1_course/curriculum/islamic_banks_management.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "id": "semester2",
                 "label": "الفصل الثاني",
@@ -1811,6 +2242,54 @@
             "label": "إدارة أعمال",
             "children": [
               {
+                "id": "semester1",
+                "label": "الفصل الأول",
+                "children": [
+                  {
+                    "id": "quality_management_course",
+                    "label": "ادارة الجودة",
+                    "children": [
+                      {
+                        "id": "courses",
+                        "label": "دورات المادة",
+                        "items": []
+                      },
+                      {
+                        "id": "curriculum",
+                        "label": "مقررات المادة",
+                        "items": [
+                          {
+                            "title": "ادارة المنظمات الخدمية",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester1/quality_management_course/curriculum/service_organizations_management.pdf"
+                          },
+                          {
+                            "title": "تقويم المشروعات ودراسة الجدوى",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester1/quality_management_course/curriculum/project_evaluation_feasibility_study.pdf"
+                          },
+                          {
+                            "title": "نظم المعلومات الادارية",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester1/quality_management_course/curriculum/management_information_systems.pdf"
+                          },
+                          {
+                            "title": "الادارة العامة",
+                            "description": "",
+                            "file": "content/lectures/year4/management/semester1/quality_management_course/curriculum/public_administration.pdf"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "summaries",
+                        "label": "ملخصات",
+                        "items": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
                 "id": "semester2",
                 "label": "الفصل الثاني",
                 "children": [
@@ -1847,7 +2326,6 @@
                       }
                     ]
                   },
-
                   {
                     "id": "management_administrative_financial_control",
                     "label": "الرقابة الإدارية والمالية",
